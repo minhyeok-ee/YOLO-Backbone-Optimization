@@ -1,3 +1,2 @@
-data/
-eval_logs/
+checkpoints/
 .gitignore
